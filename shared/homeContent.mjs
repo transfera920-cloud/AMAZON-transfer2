@@ -82,7 +82,7 @@ export const DEFAULT_HOME_FAQ = [
   },
   {
     q: '可以從哪些地方出發？',
-    a: '北中南主要縣市與宜蘭都可以出發。實際車程建議用 Google 地圖查詢，其他細節歡迎透過 LINE 詢問。',
+    a: '可從台北、新北、桃園、新竹、台中、彰化、嘉義、台南、高雄與宜蘭出發，前往全台登山口。實際車程與費用請用[價格估算系統](https://price.amazon-hike.com/)試算，也歡迎透過 LINE 詢問。',
   },
   {
     q: '高山接駁有哪些車型？哪些路線需要四驅車？',
@@ -388,13 +388,16 @@ export function renderBlockHtml(block, ctx) {
     return shell(title, ul(''));
   }
   if (block.kind === 'roadguide') {
-    const cards = (block.items || [])
-      .map(
-        (it) => `<div class="bg-[#071a10]/80 p-4 rounded-xl border border-emerald-800/40">
-${it.tag ? `<p class="text-xs ${TONE_CLASS[it.tone] || TONE_CLASS.amber} font-semibold mb-1">${esc(it.tag)}</p>\n` : ''}<h3 class="font-bold text-white text-sm mb-1">${esc(it.title)}</h3>
-${it.highlight ? `<p class="${TONE_CLASS[it.tone] || TONE_CLASS.amber} font-medium mb-1">${esc(it.highlight)}</p>\n` : ''}<p>${esc(it.desc)}</p>
-</div>`
-      )
+    const rows = (block.items || [])
+      .map((it) => {
+        const tone = TONE_CLASS[it.tone] || TONE_CLASS.amber;
+        const rule = `${it.tag ? `<p class="text-xs ${tone} font-semibold mb-1">${esc(it.tag)}</p>` : ''}${it.highlight ? `<p class="${tone} font-medium">${esc(it.highlight)}</p>` : ''}`;
+        return `<tr class="border-b border-emerald-900/50 align-top">
+<th scope="row" class="py-3 pr-4 font-bold text-white text-left">${esc(it.title)}</th>
+<td class="py-3 pr-4">${rule}</td>
+<td class="py-3">${esc(it.desc)}</td>
+</tr>`;
+      })
       .join('\n');
     return shell(
       title,
@@ -406,8 +409,20 @@ ${it.highlight ? `<p class="${TONE_CLASS[it.tone] || TONE_CLASS.amber} font-medi
 <a href="https://www.forest.gov.tw/" target="_blank" rel="noopener noreferrer" class="text-[#00e676] hover:text-white underline">林業署林道動態</a>
 </div>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-3 text-xs text-emerald-100/80">
-${cards}
+<div class="overflow-x-auto pt-3">
+<table class="w-full min-w-[34rem] border-collapse text-left text-xs text-emerald-100/80">
+<caption class="sr-only">高山道路與林道管制整理：道路、管制規則、影響百岳與接駁建議</caption>
+<thead>
+<tr class="border-b border-emerald-800/60 text-emerald-200">
+<th scope="col" class="py-2 pr-4 font-semibold">道路／林道</th>
+<th scope="col" class="py-2 pr-4 font-semibold">管制規則</th>
+<th scope="col" class="py-2 font-semibold">影響百岳與接駁建議</th>
+</tr>
+</thead>
+<tbody>
+${rows}
+</tbody>
+</table>
 </div>
 ${ctx.updated ? `<p class="mt-4 text-xs text-emerald-300/70">以上為整理資訊，管制時間可能臨時調整，出發前請以官方公告為準。本站內容更新日期：<time datetime="${esc(ctx.updated)}">${esc(ctx.updated)}</time></p>` : ''}`
     );

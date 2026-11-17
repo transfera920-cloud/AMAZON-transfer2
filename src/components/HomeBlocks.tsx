@@ -80,15 +80,29 @@ const RoadGuideBlock: React.FC<{ block: Extract<HomeBlock, { kind: 'roadguide' }
         <a href="https://www.forest.gov.tw/" target="_blank" rel="noopener noreferrer" className="text-[#00e676] hover:text-white underline decoration-emerald-600/50 underline-offset-2 transition-colors font-medium">林業署林道動態</a>
       </div>
     </div>
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
-      {block.items.map((it, i) => (
-        <div key={i} className="bg-[#071a10]/80 p-4 rounded-xl border border-emerald-800/40">
-          {it.tag && <div className="mb-2"><span className={`text-xs font-semibold ${TAG_CLASS[it.tone]}`}>{it.tag}</span></div>}
-          <h3 className="font-bold text-white text-sm mb-1">{it.title}</h3>
-          {it.highlight && <p className={`text-xs font-medium mb-1.5 ${HIGHLIGHT_CLASS[it.tone]}`}>{it.highlight}</p>}
-          <p className="text-xs text-emerald-100/70 leading-relaxed">{it.desc}</p>
-        </div>
-      ))}
+    <div className="overflow-x-auto pt-1">
+      <table className="w-full min-w-[34rem] border-collapse text-left text-xs text-emerald-100/80">
+        <caption className="sr-only">高山道路與林道管制整理：道路、管制規則、影響百岳與接駁建議</caption>
+        <thead>
+          <tr className="border-b border-emerald-800/60 text-emerald-200">
+            <th scope="col" className="py-2 pr-4 font-semibold">道路／林道</th>
+            <th scope="col" className="py-2 pr-4 font-semibold">管制規則</th>
+            <th scope="col" className="py-2 font-semibold">影響百岳與接駁建議</th>
+          </tr>
+        </thead>
+        <tbody>
+          {block.items.map((it, i) => (
+            <tr key={i} className="border-b border-emerald-900/50 align-top">
+              <th scope="row" className="py-3 pr-4 font-bold text-white text-left">{it.title}</th>
+              <td className="py-3 pr-4">
+                {it.tag && <p className={`text-xs font-semibold mb-1 ${TAG_CLASS[it.tone]}`}>{it.tag}</p>}
+                {it.highlight && <p className={`font-medium ${HIGHLIGHT_CLASS[it.tone]}`}>{it.highlight}</p>}
+              </td>
+              <td className="py-3 leading-relaxed">{it.desc}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
     {homeGenerated.updated && (
       <p className="mt-4 text-xs text-emerald-300/70">

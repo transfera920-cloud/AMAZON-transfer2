@@ -1,7 +1,7 @@
 import React from 'react';
 import { Settings, ExternalLink, MessageCircle } from 'lucide-react';
 import { SiteData } from '../types';
-import { PAGE_H1 } from '../data/seoContent';
+import { PAGE_H1, SITE_SUMMARY } from '../data/seoContent';
 
 interface HeaderProps {
   data: SiteData;
@@ -64,6 +64,14 @@ export const Header: React.FC<HeaderProps> = ({ data, onOpenAdmin, isCloudConnec
             className="text-emerald-200 text-sm md:text-base tracking-widest mb-4 font-medium drop-shadow-xs"
           >
             {data.siteSubtitle}
+          </p>
+
+          {/* 服務摘要（直接回答「提供什麼、從哪出發、怎麼預約」；與 index.html 靜態文字一致） */}
+          <p
+            id="site-summary"
+            className="max-w-3xl mx-auto text-emerald-100/80 text-sm md:text-base leading-relaxed mb-5"
+          >
+            {SITE_SUMMARY}
           </p>
 
           {/* 大 LINE 按鈕 */}

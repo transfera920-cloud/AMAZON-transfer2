@@ -92,20 +92,6 @@
         "addressCountry": "TW",
         "addressRegion": "嘉義縣"
       },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday"
-        ],
-        "opens": "08:00",
-        "closes": "22:00"
-      },
       "areaServed": [
         {
           "@type": "City",
@@ -428,7 +414,7 @@
           "name": "可以從哪些地方出發？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "北中南主要縣市與宜蘭都可以出發。實際車程建議用 Google 地圖查詢，其他細節歡迎透過 LINE 詢問。"
+            "text": "可從台北、新北、桃園、新竹、台中、彰化、嘉義、台南、高雄與宜蘭出發，前往全台登山口。實際車程與費用請用價格估算系統試算，也歡迎透過 LINE 詢問。"
           }
         },
         {
@@ -527,6 +513,10 @@
 
           <p id="site-subtitle" class="text-emerald-200 text-sm md:text-base tracking-widest mb-4 font-medium">
             安全 ‧ 舒適 ‧ 準時 | 專業百岳高山包車接駁
+          </p>
+
+          <p id="site-summary" class="max-w-3xl mx-auto text-emerald-100/80 text-sm md:text-base leading-relaxed mb-5">
+            亞馬遜高山接駁提供台灣百岳與高山登山口的包車接送，可從台北、新北、桃園、新竹、台中、彰化、嘉義、台南、高雄與宜蘭出發。車型有 9 人座商務車、7 人座休旅車與高底盤四驅車，可安排來回、單程（含 A進B出）、夜間及 D0 跨夜出發。使用合法租賃營業車與職業駕照司機，加保乘客傷害責任險每人 600 萬元。可先用價格估算系統試算費用，再透過 LINE 或電話 0972573495 預約。
           </p>
 
           <div class="flex justify-center">
@@ -681,31 +671,39 @@
 <a href="https://www.forest.gov.tw/" target="_blank" rel="noopener noreferrer" class="text-[#00e676] hover:text-white underline">林業署林道動態</a>
 </div>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-3 text-xs text-emerald-100/80">
-<div class="bg-[#071a10]/80 p-4 rounded-xl border border-emerald-800/40">
-<p class="text-xs text-amber-200/90 font-semibold mb-1">夜間常態管制</p>
-<h3 class="font-bold text-white text-sm mb-1">台21線 新中橫公路（草坪頭至塔塔加段）</h3>
-<p class="text-amber-200/90 font-medium mb-1">每日 17:30 至隔日 07:00 實施常態夜間預警性封閉管制</p>
-<p>影響百岳：玉山主峰、排雲山莊、鹿林麟趾山。登山接駁若欲一早起登，需在 07:00 後通過或提前於前一日 17:30 前抵達東埔山莊 D0。</p>
-</div>
-<div class="bg-[#071a10]/80 p-4 rounded-xl border border-emerald-800/40">
-<p class="text-xs text-blue-200/90 font-semibold mb-1">雪季／天候管制</p>
-<h3 class="font-bold text-white text-sm mb-1">台14甲線 合歡山景觀公路（翠峰至大禹嶺段）</h3>
-<p class="text-blue-200/90 font-medium mb-1">視降雪與路面結冰彈性啟動雪季管制，夜間常態預警封閉</p>
-<p>影響百岳：合歡主東石門、合歡北西峰、奇萊主北。冬季低溫結冰期翠峰至大禹嶺需加掛雪鍊，亞馬遜高山接駁車隊備有專業雪鍊裝備與經驗駕駛。</p>
-</div>
-<div class="bg-[#071a10]/80 p-4 rounded-xl border border-emerald-800/40">
-<p class="text-xs text-red-200/90 font-semibold mb-1">每週二四全日封閉</p>
-<h3 class="font-bold text-white text-sm mb-1">台20線 南橫公路（梅山口至向陽登山口）</h3>
-<p class="text-red-200/90 font-medium mb-1">每週二、週四不開放；開放日 07:00~14:00 放行，17:00 前淨空</p>
-<p>影響百岳：嘉明湖（向陽）、戒茂斯、南橫三星。欲攀登向陽嘉明湖請務必避開二、四道路維護日，亞馬遜高山接駁依通行規定彈性調度車趟。</p>
-</div>
-<div class="bg-[#071a10]/80 p-4 rounded-xl border border-emerald-800/40">
-<p class="text-xs text-amber-200/90 font-semibold mb-1">四驅專用／日間開放</p>
-<h3 class="font-bold text-white text-sm mb-1">郡大林道（檢查哨至 32K 登山口）</h3>
-<p class="text-amber-200/90 font-medium mb-1">開放時間 06:00 ~ 17:00（夜間關閉）；限高底盤四驅車進入</p>
-<p>路面崎嶇不平且多坑洞碎石，一般轎車切勿進入。亞馬遜高山接駁提供專用高底盤 4WD 四驅越野車與經驗司機帶路，確保全隊安全抵達。</p>
-</div>
+<div class="overflow-x-auto pt-3">
+<table class="w-full min-w-[34rem] border-collapse text-left text-xs text-emerald-100/80">
+<caption class="sr-only">高山道路與林道管制整理：道路、管制規則、影響百岳與接駁建議</caption>
+<thead>
+<tr class="border-b border-emerald-800/60 text-emerald-200">
+<th scope="col" class="py-2 pr-4 font-semibold">道路／林道</th>
+<th scope="col" class="py-2 pr-4 font-semibold">管制規則</th>
+<th scope="col" class="py-2 font-semibold">影響百岳與接駁建議</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-emerald-900/50 align-top">
+<th scope="row" class="py-3 pr-4 font-bold text-white text-left">台21線 新中橫公路（草坪頭至塔塔加段）</th>
+<td class="py-3 pr-4"><p class="text-xs text-amber-200/90 font-semibold mb-1">夜間常態管制</p><p class="text-amber-200/90 font-medium">每日 17:30 至隔日 07:00 實施常態夜間預警性封閉管制</p></td>
+<td class="py-3">影響百岳：玉山主峰、排雲山莊、鹿林麟趾山。登山接駁若欲一早起登，需在 07:00 後通過或提前於前一日 17:30 前抵達東埔山莊 D0。</td>
+</tr>
+<tr class="border-b border-emerald-900/50 align-top">
+<th scope="row" class="py-3 pr-4 font-bold text-white text-left">台14甲線 合歡山景觀公路（翠峰至大禹嶺段）</th>
+<td class="py-3 pr-4"><p class="text-xs text-blue-200/90 font-semibold mb-1">雪季／天候管制</p><p class="text-blue-200/90 font-medium">視降雪與路面結冰彈性啟動雪季管制，夜間常態預警封閉</p></td>
+<td class="py-3">影響百岳：合歡主東石門、合歡北西峰、奇萊主北。冬季低溫結冰期翠峰至大禹嶺需加掛雪鍊，亞馬遜高山接駁車隊備有專業雪鍊裝備與經驗駕駛。</td>
+</tr>
+<tr class="border-b border-emerald-900/50 align-top">
+<th scope="row" class="py-3 pr-4 font-bold text-white text-left">台20線 南橫公路（梅山口至向陽登山口）</th>
+<td class="py-3 pr-4"><p class="text-xs text-red-200/90 font-semibold mb-1">每週二四全日封閉</p><p class="text-red-200/90 font-medium">每週二、週四不開放；開放日 07:00~14:00 放行，17:00 前淨空</p></td>
+<td class="py-3">影響百岳：嘉明湖（向陽）、戒茂斯、南橫三星。欲攀登向陽嘉明湖請務必避開二、四道路維護日，亞馬遜高山接駁依通行規定彈性調度車趟。</td>
+</tr>
+<tr class="border-b border-emerald-900/50 align-top">
+<th scope="row" class="py-3 pr-4 font-bold text-white text-left">郡大林道（檢查哨至 32K 登山口）</th>
+<td class="py-3 pr-4"><p class="text-xs text-amber-200/90 font-semibold mb-1">四驅專用／日間開放</p><p class="text-amber-200/90 font-medium">開放時間 06:00 ~ 17:00（夜間關閉）；限高底盤四驅車進入</p></td>
+<td class="py-3">路面崎嶇不平且多坑洞碎石，一般轎車切勿進入。亞馬遜高山接駁提供專用高底盤 4WD 四驅越野車與經驗司機帶路，確保全隊安全抵達。</td>
+</tr>
+</tbody>
+</table>
 </div>
 <p class="mt-4 text-xs text-emerald-300/70">以上為整理資訊，管制時間可能臨時調整，出發前請以官方公告為準。本站內容更新日期：<time datetime="2026-10-21">2026-10-21</time></p>
 </section>
@@ -727,7 +725,7 @@
 </div>
 <div>
 <h3 class="font-bold text-white text-sm md:text-base mb-1">可以從哪些地方出發？</h3>
-<p>北中南主要縣市與宜蘭都可以出發。實際車程建議用 Google 地圖查詢，其他細節歡迎透過 LINE 詢問。</p>
+<p>可從台北、新北、桃園、新竹、台中、彰化、嘉義、台南、高雄與宜蘭出發，前往全台登山口。實際車程與費用請用<a href="https://price.amazon-hike.com/" target="_blank" rel="noopener noreferrer" class="font-semibold text-[#00e676] hover:text-white underline decoration-emerald-600/50 underline-offset-2 transition-colors">價格估算系統</a>試算，也歡迎透過 LINE 詢問。</p>
 </div>
 <div>
 <h3 class="font-bold text-white text-sm md:text-base mb-1">高山接駁有哪些車型？哪些路線需要四驅車？</h3>

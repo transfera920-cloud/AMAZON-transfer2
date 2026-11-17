@@ -19,7 +19,9 @@ export const HOME_FAQ: HomeFaqItem[] = [
   {
     question: "可以從哪些地方出發？",
     answer: [
-      "北中南主要縣市與宜蘭都可以出發。實際車程建議用 Google 地圖查詢，其他細節歡迎透過 LINE 詢問。",
+      "可從台北、新北、桃園、新竹、台中、彰化、嘉義、台南、高雄與宜蘭出發，前往全台登山口。實際車程與費用請用",
+      { text: "價格估算系統", href: "https://price.amazon-hike.com/" },
+      "試算，也歡迎透過 LINE 詢問。",
     ],
   },
   {
