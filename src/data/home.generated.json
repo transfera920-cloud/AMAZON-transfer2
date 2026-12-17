@@ -1,5 +1,6 @@
 {
   "_說明": "由 scripts/build-home.mjs 在建置時自動產生，請勿手動修改。",
+  "updated": "2026-11-27",
   "routes": {
     "popular": [
       {
@@ -55,7 +56,7 @@
         "slug": "jundashan",
         "url": "/jundashan/",
         "name": "郡大山｜望鄉部落 (含林道接駁)",
-        "desc": "八大秀、郡大林道 32K 搖晃專車直達登山口",
+        "desc": "郡大林道 32K 搖晃專車直達登山口",
         "navName": "郡大山"
       }
     ],
@@ -96,27 +97,6 @@
         "navName": "閂山鈴鳴山"
       },
       {
-        "slug": "biyang",
-        "url": "/biyang/",
-        "name": "畢羊縱走｜820 林道起點｜慈恩隧道口",
-        "desc": "畢羊縱走（畢祿山、羊頭山）",
-        "navName": "畢羊縱走"
-      },
-      {
-        "slug": "nenggao-andongjun",
-        "url": "/nenggao-andongjun/",
-        "name": "能高安東軍｜屯原雲天宮｜奧萬大森林遊樂區",
-        "desc": "能高安東軍縱走",
-        "navName": "能高安東軍"
-      },
-      {
-        "slug": "wanda",
-        "url": "/wanda/",
-        "name": "干卓萬｜萬大林道｜武界林道",
-        "desc": "干卓萬縱走",
-        "navName": "干卓萬"
-      },
-      {
         "slug": "batongguan",
         "url": "/batongguan/",
         "name": "八通關｜八通關登山口",
@@ -136,6 +116,336 @@
         "name": "北大武山｜北大武登山口",
         "desc": "北大武山",
         "navName": "北大武山"
+      }
+    ],
+    "cmvluypbk": [
+      {
+        "slug": "biyang",
+        "url": "/biyang/",
+        "name": "畢羊縱走｜820 林道起點｜慈恩隧道口",
+        "desc": "畢羊縱走（畢祿山、羊頭山）",
+        "navName": "畢羊縱走"
+      },
+      {
+        "slug": "xuejian",
+        "url": "/xuejian/",
+        "name": "雪劍縱走",
+        "desc": "",
+        "navName": "雪劍縱走"
+      },
+      {
+        "slug": "zhixuejian",
+        "url": "/zhixuejian/",
+        "name": "志雪劍縱走",
+        "desc": "",
+        "navName": "志雪劍縱走"
+      },
+      {
+        "slug": "zhixue",
+        "url": "/zhixue/",
+        "name": "志雪縱走",
+        "desc": "",
+        "navName": "志雪縱走"
+      },
+      {
+        "slug": "taijia",
+        "url": "/taijia/",
+        "name": "太加縱走",
+        "desc": "",
+        "navName": "太加縱走"
+      },
+      {
+        "slug": "xiakaluo-shilu-yanglao",
+        "url": "/xiakaluo-shilu-yanglao/",
+        "name": "霞喀羅古道石鹿進養老出",
+        "desc": "",
+        "navName": "霞喀羅石鹿進養老出接駁"
+      },
+      {
+        "slug": "xiakaluo-shilu",
+        "url": "/xiakaluo-shilu/",
+        "name": "霞喀羅古道石鹿原路去回",
+        "desc": "",
+        "navName": "霞喀羅石鹿原路去回接駁"
+      },
+      {
+        "slug": "xiakaluo-yanglao",
+        "url": "/xiakaluo-yanglao/",
+        "name": "霞喀羅古道養老原路去回",
+        "desc": "",
+        "navName": "霞喀羅養老原路去回接駁"
+      },
+      {
+        "slug": "fuba-fushan-baling",
+        "url": "/fuba-fushan-baling/",
+        "name": "福巴越嶺古道接駁",
+        "desc": "",
+        "navName": "福巴越嶺古道接駁"
+      },
+      {
+        "slug": "hehuan-beixi-huagang",
+        "url": "/hehuan-beixi-huagang/",
+        "name": "合歡北西下華崗接駁",
+        "desc": "",
+        "navName": "合歡北西下華崗接駁"
+      },
+      {
+        "slug": "luoma-zongzou",
+        "url": "/luoma-zongzou/",
+        "name": "羅馬縱走接駁",
+        "desc": "",
+        "navName": "羅馬縱走接駁"
+      },
+      {
+        "slug": "zuomi-zongzou",
+        "url": "/zuomi-zongzou/",
+        "name": "佐米縱走接駁",
+        "desc": "",
+        "navName": "佐米縱走接駁"
+      },
+      {
+        "slug": "pingduo-zongzou",
+        "url": "/pingduo-zongzou/",
+        "name": "平多縱走接駁",
+        "desc": "",
+        "navName": "平多縱走接駁"
+      },
+      {
+        "slug": "alishan-shanlinxi-zongzou",
+        "url": "/alishan-shanlinxi-zongzou/",
+        "name": "阿溪縱走接駁",
+        "desc": "",
+        "navName": "阿溪縱走接駁"
+      },
+      {
+        "slug": "feng-a-zongzou",
+        "url": "/feng-a-zongzou/",
+        "name": "豐阿縱走接駁",
+        "desc": "",
+        "navName": "豐阿縱走接駁"
+      },
+      {
+        "slug": "lexue-zongzou",
+        "url": "/lexue-zongzou/",
+        "name": "樂雪縱走",
+        "desc": "",
+        "navName": "樂雪縱走"
+      },
+      {
+        "slug": "xiuba",
+        "url": "/xiuba/",
+        "name": "秀霸線接駁",
+        "desc": "",
+        "navName": "秀霸線接駁"
+      },
+      {
+        "slug": "tamoba",
+        "url": "/tamoba/",
+        "name": "塔魔巴縱走接駁",
+        "desc": "",
+        "navName": "塔魔巴縱走接駁"
+      },
+      {
+        "slug": "tamoba-qisong",
+        "url": "/tamoba-qisong/",
+        "name": "塔魔巴棲松縱走接駁",
+        "desc": "",
+        "navName": "塔魔巴棲松縱走接駁"
+      },
+      {
+        "slug": "makezongzou",
+        "url": "/makezongzou/",
+        "name": "馬克縱走接駁",
+        "desc": "",
+        "navName": "馬克縱走接駁"
+      },
+      {
+        "slug": "shenxian",
+        "url": "/shenxian/",
+        "name": "神仙縱走接駁",
+        "desc": "",
+        "navName": "神仙縱走接駁"
+      }
+    ],
+    "cmvir0s7f": [
+      {
+        "slug": "beiyiduan",
+        "url": "/beiyiduan/",
+        "name": "北一段縱走",
+        "desc": "",
+        "navName": "北一段縱走"
+      },
+      {
+        "slug": "beierduan",
+        "url": "/beierduan/",
+        "name": "北二段縱走",
+        "desc": "",
+        "navName": "北二段縱走"
+      },
+      {
+        "slug": "nenggao-andongjun",
+        "url": "/nenggao-andongjun/",
+        "name": "能高安東軍｜屯原雲天宮｜奧萬大森林遊樂區",
+        "desc": "能高安東軍縱走",
+        "navName": "能高安東軍"
+      },
+      {
+        "slug": "nansanduan",
+        "url": "/nansanduan/",
+        "name": "南三段縱走",
+        "desc": "",
+        "navName": "南三段縱走"
+      },
+      {
+        "slug": "nanerduan",
+        "url": "/nanerduan/",
+        "name": "南二段縱走",
+        "desc": "",
+        "navName": "南二段縱走"
+      },
+      {
+        "slug": "nanyiduan",
+        "url": "/nanyiduan/",
+        "name": "南一段縱走",
+        "desc": "",
+        "navName": "南一段縱走"
+      },
+      {
+        "slug": "qilai-dongleng",
+        "url": "/qilai-dongleng/",
+        "name": "奇萊東稜縱走",
+        "desc": "",
+        "navName": "奇萊東稜縱走"
+      },
+      {
+        "slug": "wanda",
+        "url": "/wanda/",
+        "name": "干卓萬｜萬大林道｜武界林道",
+        "desc": "干卓萬縱走",
+        "navName": "干卓萬縱走"
+      },
+      {
+        "slug": "mabo",
+        "url": "/mabo/",
+        "name": "馬博拉斯橫斷縱走",
+        "desc": "",
+        "navName": "馬博拉斯橫斷縱走"
+      },
+      {
+        "slug": "xinkang",
+        "url": "/xinkang/",
+        "name": "新康橫斷縱走",
+        "desc": "",
+        "navName": "新康橫斷縱走"
+      },
+      {
+        "slug": "xueshanxileng",
+        "url": "/xueshanxileng/",
+        "name": "雪山西稜縱走",
+        "desc": "",
+        "navName": "雪山西稜縱走"
+      },
+      {
+        "slug": "shengleng-o",
+        "url": "/shengleng-o/",
+        "name": "聖稜線O型縱走",
+        "desc": "",
+        "navName": "聖稜線O型縱走"
+      },
+      {
+        "slug": "shengleng-i",
+        "url": "/shengleng-i/",
+        "name": "聖稜線I型縱走",
+        "desc": "",
+        "navName": "聖稜線I型縱走"
+      }
+    ],
+    "cmvm0a4j0": [
+      {
+        "slug": "guguan-qixiong",
+        "url": "/guguan-qixiong/",
+        "name": "谷關七雄接駁",
+        "desc": "",
+        "navName": "谷關七雄接駁"
+      },
+      {
+        "slug": "puli-liuxiu",
+        "url": "/puli-liuxiu/",
+        "name": "埔里六秀接駁",
+        "desc": "",
+        "navName": "埔里六秀接駁"
+      },
+      {
+        "slug": "jianshi-wuma",
+        "url": "/jianshi-wuma/",
+        "name": "尖石五馬接駁",
+        "desc": "",
+        "navName": "尖石五馬接駁"
+      }
+    ],
+    "cmvm1jo9w": [
+      {
+        "slug": "gaodao",
+        "url": "/gaodao/",
+        "name": "高島縱走接駁",
+        "desc": "",
+        "navName": "高島縱走接駁"
+      },
+      {
+        "slug": "tamanshan",
+        "url": "/tamanshan/",
+        "name": "塔曼山接駁",
+        "desc": "",
+        "navName": "塔曼山接駁"
+      },
+      {
+        "slug": "beichatianshan",
+        "url": "/beichatianshan/",
+        "name": "北插天山接駁",
+        "desc": "",
+        "navName": "北插天山接駁"
+      },
+      {
+        "slug": "nanchatianshan",
+        "url": "/nanchatianshan/",
+        "name": "南插天山接駁",
+        "desc": "",
+        "navName": "南插天山接駁"
+      },
+      {
+        "slug": "beidelaman",
+        "url": "/beidelaman/",
+        "name": "北得拉曼接駁",
+        "desc": "",
+        "navName": "北得拉曼接駁"
+      },
+      {
+        "slug": "jialishan",
+        "url": "/jialishan/",
+        "name": "加里山接駁",
+        "desc": "",
+        "navName": "加里山接駁"
+      },
+      {
+        "slug": "malabangshan",
+        "url": "/malabangshan/",
+        "name": "馬拉邦山接駁",
+        "desc": "",
+        "navName": "馬拉邦山接駁"
+      },
+      {
+        "slug": "zhenxibao",
+        "url": "/zhenxibao/",
+        "name": "鎮西堡接駁",
+        "desc": "",
+        "navName": "鎮西堡接駁"
+      },
+      {
+        "slug": "simakusi",
+        "url": "/simakusi/",
+        "name": "司馬庫斯接駁",
+        "desc": "",
+        "navName": "司馬庫斯接駁"
       }
     ]
   }

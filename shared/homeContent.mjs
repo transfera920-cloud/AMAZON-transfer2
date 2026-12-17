@@ -302,13 +302,18 @@ function cleanBlocks(list, popularTitle) {
   return out.length ? out : defaultHomeBlocks(popularTitle);
 }
 
+const EXTRA_HOME_FAQ = [
+  { q: '因為天氣或封路無法成行，要收費嗎？', a: '因天候、封路等不可抗力因素無法成行，不收費用。是否成行以出發前三天的天氣預報為準，由我們依登山專業判讀；自己取消或改期視實際情況與專業判斷而定，沒有固定收費標準，越早告知越好安排。' },
+  { q: '下山延誤，車子會等嗎？等待怎麼算？', a: '一般下山延誤可協調等待，緊急撤退或受傷先救援醫療。共乘不因一人遲到無限等待，等待與超時於預約確認時講清，車輛延誤會即時通知，不以道路安全換準時。' },
+  { q: '付款方式是什麼？需要先付訂金嗎？', a: '一般不先收訂金，網站不提供線上付款，預約由 LINE 專人處理，付款方式與時點於預約確認時講清。可提供收據，開立發票另加稅金，報帳請預約時先告知。' },
+];
 /** 把 Firestore settings/general 的原始資料整理成首頁內容（缺的欄位用預設） */
 export function resolveHomeContent(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
   const popularTitle = typeof r.popularRoutesTitle === 'string' && r.popularRoutesTitle.trim() ? r.popularRoutesTitle.trim() : '';
   return {
     blocks: cleanBlocks(r.homeBlocks, popularTitle),
-    faq: cleanFaq(r.homeFaq, DEFAULT_HOME_FAQ),
+    faq: (() => { const base = cleanFaq(r.homeFaq, DEFAULT_HOME_FAQ); const have = new Set(base.map((f) => f.q)); return [...base, ...EXTRA_HOME_FAQ.filter((f) => !have.has(f.q))]; })(),
     permitFaq: cleanFaq(r.permitFaq, DEFAULT_PERMIT_FAQ),
   };
 }
@@ -441,7 +446,7 @@ ${ctx.updated ? `<p class="mt-4 text-xs text-emerald-300/70">以上為整理資�
 export function renderHomeBlocksHtml(content, routes, updated = '') {
   const ctx = { routes, faq: content.faq, updated };
   // 路線清單區塊（熱門／更多）不再顯示在頁面中間，路線連結改由上方的路線選單呈現（renderNavHtml）
-  return content.blocks.filter((b) => b.kind !== 'routes').map((b) => renderBlockHtml(b, ctx)).filter(Boolean).join('\n\n');
+  return content.blocks.filter((b) => b.kind !== 'routes').map((b) => renderBlockHtml(b, ctx)).filter(Boolean).join('\n\n') + '\n\n' + shell('登山接駁服務說明', '<div class="text-emerald-100/85 leading-relaxed text-sm md:text-base space-y-4"><p>第一次安排<a href="/hiking-shuttle/" class="' + LINK_CLASS + '">登山接駁</a>，先看領隊如何整合天候與林道判讀、時間怎麼反推、費用與預約方式。</p></div>');
 }
 
 /* ------------------------------------------------------------------ */

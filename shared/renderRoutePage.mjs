@@ -161,7 +161,7 @@ function groupByCategory(list, categories) {
   return groups.filter((g) => g.items.length);
 }
 
-const linkText = (r) => `${r.navName || r.name}接駁`;
+const linkText = (r) => { const n = String(r.navName || r.name || ''); return n.endsWith('接駁') ? n : `${n}接駁`; };
 
 /** 頁面頂端的分類選單（<details> 純 HTML，不需要 JS；連結全部在 HTML 裡，爬蟲讀得到） */
 function regionMenu(groups, currentSlug) {
@@ -250,10 +250,11 @@ export function addHeadingIds(html = '') {
 }
 
 const validDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(String(d || ''));
+const dedupeFaq = (list) => { const seen = new Set(); return (list || []).filter((f) => { if (!f || !f.q || !f.a) return false; const k = String(f.q).trim(); if (seen.has(k)) return false; seen.add(k); return true; }); };
 
 function buildJsonLd(route, paras, contact = DEFAULT_CONTACT) {
   const url = `${SITE}/${route.slug}/`;
-  const faq = (route.faq || []).filter((f) => f && f.q && f.a);
+  const faq = dedupeFaq(route.faq);
   const photos = visiblePhotos(route);
   const graph = [
     {
@@ -437,14 +438,13 @@ ${DAY_THEME_HEAD}</head>
 `;
 
   const sections = (route.sections || [])
-    .filter((s) => s && String(s.body || '').trim())
+    .filter((s) => s && String(s.body || '').trim() && !/^出發前準備(標題|內容)$/.test(String(s.heading || '').trim()) && !(String(s.heading || '').trim() === '常見問題' && dedupeFaq(route.faq).length))
     .map((s) => `<h2>${esc(s.heading)}</h2>\n${bodyToHtml(s.body)}\n\n`);
   // 登山口街景放在第一、第二個區塊中間（只有一個區塊時接在它後面）
   const svHtml = svData.length ? streetviewBlock(route, svData) : '';
   const sectionsHtml = sections.slice(0, 1).join('') + svHtml + sections.slice(1).join('');
 
-  const faq = (route.faq || [])
-    .filter((f) => f && f.q && f.a)
+  const faq = dedupeFaq(route.faq)
     .map((f) => `<h3>${esc(f.q)}</h3>\n<p>${inline(f.a)}</p>\n`)
     .join('');
 
@@ -461,7 +461,7 @@ ${validDate(route.updatedAt) ? `<p class="updated">最後更新：<time datetime
 
 ${sectionsHtml}${photos.length ? photosBlock(photos, photosHeadingOf(route)) : ''}${withVideo ? videoBlock(route, paras) : ''}${faq ? `<h2>常見問題</h2>\n${faq}\n` : ''}${prep}${liveCamLine(route)}${regionGroups ? regionFooter(regionGroups, route.slug) : navLinks ? `<h2>其他登山接駁路線</h2>\n<p>${navLinks}</p>\n` : ''}${route.group !== 'popular' ? `<p>更多路線請見<a href="/">首頁的「${esc((ctx.categoryTitles && ctx.categoryTitles[route.group]) || '更多百岳登山接駁路線')}」</a>。</p>\n` : ''}${articles.length ? articlesBlock(articles) : ''}${bodyToHtml(closing)}
 ${fleetBlockHtml(2)}<p style="margin-top:40px"><a href="/about/">關於我們與保險：公司登記、乘客險、服務規則</a></p>
-<p><a href="/">← 回到${BRAND}首頁</a></p>
+<p><a href="/hiking-shuttle/">登山接駁</a>｜<a href="/">← 回到${BRAND}首頁</a></p>
 </main>
 </body>
 </html>

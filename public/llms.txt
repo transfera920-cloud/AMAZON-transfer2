@@ -26,12 +26,67 @@
 - [南湖大山｜勝光登山口](https://transfer.amazon-hike.com/nanhu/)
 - [白姑大山｜紅香部落｜最後農家](https://transfer.amazon-hike.com/baigu/)
 - [閂山鈴鳴山｜730 林道接駁 11.7K](https://transfer.amazon-hike.com/shuanshan/)
-- [畢羊縱走｜820 林道起點｜慈恩隧道口](https://transfer.amazon-hike.com/biyang/)
-- [能高安東軍｜屯原雲天宮、奧萬大森林遊樂區](https://transfer.amazon-hike.com/nenggao-andongjun/)
-- [干卓萬｜萬大林道、武界林道](https://transfer.amazon-hike.com/wanda/)
 - [八通關｜八通關登山口](https://transfer.amazon-hike.com/batongguan/)
 - [南橫三星｜南橫登山口｜特生中心](https://transfer.amazon-hike.com/nanhengsanxing/)
 - [北大武山｜北大武登山口](https://transfer.amazon-hike.com/beidawu/)
+
+## 百岳縱走
+<!--CATEGORY:cmvir0s7f-->
+- [北一段縱走](https://transfer.amazon-hike.com/beiyiduan/)
+- [北二段縱走](https://transfer.amazon-hike.com/beierduan/)
+- [能高安東軍｜屯原雲天宮、奧萬大森林遊樂區](https://transfer.amazon-hike.com/nenggao-andongjun/)
+- [南三段縱走](https://transfer.amazon-hike.com/nansanduan/)
+- [南二段縱走](https://transfer.amazon-hike.com/nanerduan/)
+- [南一段縱走](https://transfer.amazon-hike.com/nanyiduan/)
+- [奇萊東稜縱走](https://transfer.amazon-hike.com/qilai-dongleng/)
+- [干卓萬｜萬大林道、武界林道](https://transfer.amazon-hike.com/wanda/)
+- [馬博拉斯橫斷縱走](https://transfer.amazon-hike.com/mabo/)
+- [新康橫斷縱走](https://transfer.amazon-hike.com/xinkang/)
+- [雪山西稜縱走](https://transfer.amazon-hike.com/xueshanxileng/)
+- [聖稜線O型縱走](https://transfer.amazon-hike.com/shengleng-o/)
+- [聖稜線I型縱走](https://transfer.amazon-hike.com/shengleng-i/)
+
+## A進B出路線
+<!--CATEGORY:cmvluypbk-->
+- [畢羊縱走｜820 林道起點｜慈恩隧道口](https://transfer.amazon-hike.com/biyang/)
+- [雪劍縱走](https://transfer.amazon-hike.com/xuejian/)
+- [志雪劍縱走](https://transfer.amazon-hike.com/zhixuejian/)
+- [志雪縱走](https://transfer.amazon-hike.com/zhixue/)
+- [太加縱走](https://transfer.amazon-hike.com/taijia/)
+- [霞喀羅古道接駁｜石鹿進養老出包車價格](https://transfer.amazon-hike.com/xiakaluo-shilu-yanglao/)
+- [霞喀羅古道石鹿原路去回](https://transfer.amazon-hike.com/xiakaluo-shilu/)
+- [霞喀羅古道養老原路去回](https://transfer.amazon-hike.com/xiakaluo-yanglao/)
+- [福巴越嶺古道接駁](https://transfer.amazon-hike.com/fuba-fushan-baling/)
+- [合歡北西下華崗接駁](https://transfer.amazon-hike.com/hehuan-beixi-huagang/)
+- [羅馬縱走接駁](https://transfer.amazon-hike.com/luoma-zongzou/)
+- [佐米縱走接駁](https://transfer.amazon-hike.com/zuomi-zongzou/)
+- [平多縱走接駁](https://transfer.amazon-hike.com/pingduo-zongzou/)
+- [阿溪縱走接駁](https://transfer.amazon-hike.com/alishan-shanlinxi-zongzou/)
+- [豐阿縱走接駁](https://transfer.amazon-hike.com/feng-a-zongzou/)
+- [樂雪縱走](https://transfer.amazon-hike.com/lexue-zongzou/)
+- [秀霸線接駁](https://transfer.amazon-hike.com/xiuba/)
+- [塔魔巴縱走接駁](https://transfer.amazon-hike.com/tamoba/)
+- [塔魔巴棲松縱走接駁](https://transfer.amazon-hike.com/tamoba-qisong/)
+- [馬克縱走接駁](https://transfer.amazon-hike.com/makezongzou/)
+- [神仙縱走接駁](https://transfer.amazon-hike.com/shenxian/)
+
+## 熱門郊山
+<!--CATEGORY:cmvm1jo9w-->
+- [高島縱走接駁](https://transfer.amazon-hike.com/gaodao/)
+- [塔曼山接駁](https://transfer.amazon-hike.com/tamanshan/)
+- [北插天山接駁](https://transfer.amazon-hike.com/beichatianshan/)
+- [南插天山接駁](https://transfer.amazon-hike.com/nanchatianshan/)
+- [北得拉曼接駁](https://transfer.amazon-hike.com/beidelaman/)
+- [加里山接駁](https://transfer.amazon-hike.com/jialishan/)
+- [馬拉邦山接駁](https://transfer.amazon-hike.com/malabangshan/)
+- [鎮西堡接駁](https://transfer.amazon-hike.com/zhenxibao/)
+- [司馬庫斯接駁](https://transfer.amazon-hike.com/simakusi/)
+
+## 組合路線
+<!--CATEGORY:cmvm0a4j0-->
+- [谷關七雄接駁](https://transfer.amazon-hike.com/guguan-qixiong/)
+- [埔里六秀接駁](https://transfer.amazon-hike.com/puli-liuxiu/)
+- [尖石五馬接駁](https://transfer.amazon-hike.com/jianshi-wuma/)
 
 ## 亞馬遜網站群（互相連結）
 - [亞馬遜國家山岳協會](https://amazon-hike.com/)：登山入門教學、百岳介紹、活動行事曆

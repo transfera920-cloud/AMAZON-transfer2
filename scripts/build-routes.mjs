@@ -212,6 +212,7 @@ const imagesOf = (r) =>
 const urls = [
   { loc: `${SITE}/`, lastmod: maxDate, images: fleetImageUrls(SITE) },
   ...published.map((r) => ({ loc: `${SITE}/${r.slug}/`, lastmod: r.updatedAt, images: imagesOf(r) })),
+  { loc: `${SITE}/hiking-shuttle/`, lastmod: maxDate, images: [] },
   { loc: `${SITE}/permit/`, lastmod: maxDate, images: [] },
   { loc: `${SITE}/about/`, lastmod: ABOUT_UPDATED, images: fleetImageUrls(SITE) },
 ];
