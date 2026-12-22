@@ -91,6 +91,8 @@
 ## 亞馬遜網站群（互相連結）
 - [亞馬遜國家山岳協會](https://amazon-hike.com/)：登山入門教學、百岳介紹、活動行事曆
 - [登山接駁費用試算](https://price.amazon-hike.com/)：輸入起點與登山口試算預估包車費用
+- [登山接駁共乘](https://pool.amazon-hike.com/)：人數不足整車時找山友分攤車資，車資總額不變、增加分母分攤，LINE 社群約共乘
+- [登山接駁](https://transfer.amazon-hike.com/hiking-shuttle/)：全台百岳登山口包車接送與共乘分工、集合點與費用說明
 - [郡大山・西巒大山接駁與共乘](https://shuttle.amazon-hike.com/)：郡大林道四驅接駁、單日共乘、整車費用
 - [D0 登山口住宿查詢](https://stays.amazon-hike.com/trailhead-stays)：以 Google 地圖查詢登山口附近住宿與駕車時間
 - [下山慶功宴查詢](https://feast.amazon-hike.com/)：登山口附近餐廳與補給搜尋

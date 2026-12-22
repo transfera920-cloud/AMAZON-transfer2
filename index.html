@@ -8,8 +8,10 @@
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" href="/favicon-192x192.png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="application/rss+xml" title="亞馬遜高山接駁" href="/feed.xml" />
     <meta name="theme-color" content="#0E3B27" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="林裕彥（高山領隊）" />
     <meta id="seo-desc" name="description" content="亞馬遜高山接駁提供全台灣熱門百岳與高山步道之專業登山接駁服務。合歡山、雪山、玉山、嘉明湖包車接送、即時路況管制查詢與價格估算。合法租賃營業車、職業駕照司機、600萬乘客傷害責任險。" />
     
     <!-- OpenGraph 社群分享卡片 -->
@@ -53,8 +55,17 @@
       "sameAs": [
         "https://lin.ee/TJJLV36",
         "https://www.facebook.com/groups/518840791872080",
-        "https://amazon-hike.com/"
+        "https://amazon-hike.com/",
+        "https://shuttle.amazon-hike.com/",
+        "https://price.amazon-hike.com/",
+        "https://pool.amazon-hike.com/"
       ],
+      "founder": {
+        "@type": "Person",
+        "@id": "https://amazon-hike.com/#person",
+        "name": "林裕彥",
+        "jobTitle": "高山領隊"
+      },
       "telephone": "+886972573495",
       "email": "amazonchiayi@gmail.com",
       "contactPoint": {
@@ -839,6 +850,14 @@
       "inLanguage": "zh-TW",
       "publisher": {
         "@id": "https://transfer.amazon-hike.com/#org"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://transfer.amazon-hike.com/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
     },
     {
@@ -854,6 +873,19 @@
         "@id": "https://transfer.amazon-hike.com/#org"
       },
       "dateModified": "2026-11-27",
+      "author": {
+        "@type": "Person",
+        "@id": "https://amazon-hike.com/#person",
+        "name": "林裕彥",
+        "jobTitle": "高山領隊",
+        "description": "亞馬遜國家山岳協會領隊，10 年以上帶隊經驗，百岳不重複完登 3 次，山域嚮導證書 114TG040046。",
+        "worksFor": {
+          "@id": "https://transfer.amazon-hike.com/#org"
+        },
+        "sameAs": [
+          "https://amazon-hike.com/"
+        ]
+      },
       "relatedLink": [
         "https://amazon-hike.com/",
         "https://price.amazon-hike.com/",
@@ -975,7 +1007,7 @@
   ]
 }
     </script>
-  <script>(function(){function s(){var d;try{var m=/[?&]day=([0-6])(?:&|#|$)/.exec(location.search);if(m){d=+m[1]}else{d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Taipei',weekday:'short'}).format(new Date())]}},{"@type":"Question","name":"因為天氣或封路無法成行，要收費嗎？","acceptedAnswer":{"@type":"Answer","text":"因天候、封路等不可抗力因素無法成行，不收費用。是否成行以出發前三天的天氣預報為準，由我們依登山專業判讀；自己取消或改期視實際情況與專業判斷而定，沒有固定收費標準，越早告知越好安排。"}},{"@type":"Question","name":"下山延誤，車子會等嗎？等待怎麼算？","acceptedAnswer":{"@type":"Answer","text":"一般下山延誤可協調等待，緊急撤退或受傷先救援醫療。共乘不因一人遲到無限等待，等待與超時於預約確認時講清，車輛延誤會即時通知，不以道路安全換準時。"}},{"@type":"Question","name":"付款方式是什麼？需要先付訂金嗎？","acceptedAnswer":{"@type":"Answer","text":"一般不先收訂金，網站不提供線上付款，預約由 LINE 專人處理，付款方式與時點於預約確認時講清。可提供收據，開立發票另加稅金，報帳請預約時先告知。"}}catch(e){}if(d===undefined)d=new Date().getDay();document.documentElement.setAttribute('data-day',d)}s();document.addEventListener('visibilitychange',s)})();</script>
+  <script>(function(){function s(){var d;try{var m=/[?&]day=([0-6])(?:&|#|$)/.exec(location.search);if(m){d=+m[1]}else{d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Taipei',weekday:'short'}).format(new Date())]}}catch(e){}if(d===undefined)d=new Date().getDay();document.documentElement.setAttribute('data-day',d)}s();document.addEventListener('visibilitychange',s)})();</script>
 <link rel="stylesheet" href="/day-theme.css" />
 </head>
   <body class="min-h-screen bg-[#07130e] text-slate-100 flex flex-col font-sans antialiased">
