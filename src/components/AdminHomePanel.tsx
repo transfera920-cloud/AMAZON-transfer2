@@ -355,7 +355,7 @@ export const AdminHomePanel: React.FC<Props> = ({ initial, routes, missingSeedCo
                       <select className={`${inputCls} !w-auto`} value={it.tone} onChange={(e) => updRoad(i, ri, { tone: e.target.value as RoadItem['tone'] })}>
                         {(Object.keys(TONE_LABEL) as RoadItem['tone'][]).map((t) => <option key={t} value={t}>{TONE_LABEL[t]}</option>)}
                       </select>
-                      <input className={`${inputCls} flex-1 min-w-[140px]`} placeholder="標籤（例：每週二四全日封閉）" value={it.tag} onChange={(e) => updRoad(i, ri, { tag: e.target.value })} />
+                      <input className={`${inputCls} flex-1 min-w-[140px]`} placeholder="標籤（例：每週二三四全日封閉）" value={it.tag} onChange={(e) => updRoad(i, ri, { tag: e.target.value })} />
                       <button className={btnGhost} disabled={ri === 0} onClick={() => updBlock(i, { items: moveItem(b.items, ri, -1) })}><ArrowUp className="w-3.5 h-3.5" /></button>
                       <button className={btnGhost} disabled={ri === b.items.length - 1} onClick={() => updBlock(i, { items: moveItem(b.items, ri, 1) })}><ArrowDown className="w-3.5 h-3.5" /></button>
                       <button className={`${btnGhost} text-red-600`} onClick={() => { if (window.confirm(`刪除「${it.title || '(未命名)'}」？`)) updBlock(i, { items: b.items.filter((_, k) => k !== ri) }); }}><Trash2 className="w-3.5 h-3.5" /></button>

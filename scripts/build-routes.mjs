@@ -71,6 +71,8 @@ function loadSeed() {
   return JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'routes.seed.json'), 'utf8'));
 }
 
+// v4 起路線頁新增集合點/共乘/試算段落、v5 修南橫管制；內容變更日下限，避免最後更新與 sitemap lastmod 停在舊日期。
+const CONTENT_DATE_FLOOR = '2026-12-26';
 function normalize(r) {
   const arr = (v) => (Array.isArray(v) ? v : []);
   return {
@@ -84,7 +86,7 @@ function normalize(r) {
     photos: arr(r.photos),
     video: r.video && typeof r.video === 'object' ? { ...r.video, summary: arr(r.video.summary) } : {},
     prep: r.prep && typeof r.prep === 'object' ? r.prep : { heading: '', body: '' },
-    updatedAt: /^\d{4}-\d{2}-\d{2}$/.test(r.updatedAt || '') ? r.updatedAt : new Date().toISOString().slice(0, 10),
+    updatedAt: (() => { const d = /^\d{4}-\d{2}-\d{2}$/.test(r.updatedAt || '') ? r.updatedAt : new Date().toISOString().slice(0, 10); return d < CONTENT_DATE_FLOOR ? CONTENT_DATE_FLOOR : d; })(),
   };
 }
 

@@ -163,11 +163,11 @@ export const RoadStatusGuideSection: React.FC = () => (
       </div>
 
       <div className="bg-[#071a10]/80 p-4 rounded-xl border border-emerald-800/40">
-        <div className="mb-2"><span className="text-xs text-red-300 font-semibold">每週二四全日封閉</span></div>
+        <div className="mb-2"><span className="text-xs text-red-300 font-semibold">每週二三四全日封閉</span></div>
         <h3 className="font-bold text-white text-sm mb-1">台20線 南橫公路（梅山口至向陽登山口）</h3>
-        <p className="text-xs text-red-200/90 font-medium mb-1.5">每週二、週四不開放；開放日 07:00~14:00 放行，17:00 前淨空</p>
+        <p className="text-xs text-red-200/90 font-medium mb-1.5">每週二、三、四不開放；週五至週一 07:00~14:00 放行，17:00 前淨空</p>
         <p className="text-xs text-emerald-100/70 leading-relaxed">
-          影響百岳：嘉明湖（向陽）、戒茂斯、南橫三星。欲攀登向陽嘉明湖請務必避開二、四道路維護日，亞馬遜高山接駁依通行規定彈性調度車趟。
+          影響百岳：嘉明湖（向陽）、戒茂斯、南橫三星。欲攀登向陽嘉明湖請務必避開二、三、四管制日，亞馬遜高山接駁依通行規定彈性調度車趟。
         </p>
       </div>
 

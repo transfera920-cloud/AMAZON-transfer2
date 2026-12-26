@@ -61,10 +61,10 @@ export const DEFAULT_ROAD_ITEMS = [
   },
   {
     tone: 'red',
-    tag: '每週二四全日封閉',
+    tag: '每週二三四全日封閉',
     title: '台20線 南橫公路（梅山口至向陽登山口）',
-    highlight: '每週二、週四不開放；開放日 07:00~14:00 放行，17:00 前淨空',
-    desc: '影響百岳：嘉明湖（向陽）、戒茂斯、南橫三星。欲攀登向陽嘉明湖請務必避開二、四道路維護日，亞馬遜高山接駁依通行規定彈性調度車趟。',
+    highlight: '每週二、三、四不開放；週五至週一 07:00~14:00 放行，17:00 前淨空',
+    desc: '影響百岳：嘉明湖（向陽）、戒茂斯、南橫三星。欲攀登向陽嘉明湖請務必避開二、三、四管制日，亞馬遜高山接駁依通行規定彈性調度車趟。',
   },
   {
     tone: 'amber',
@@ -308,12 +308,14 @@ const EXTRA_HOME_FAQ = [
   { q: '付款方式是什麼？需要先付訂金嗎？', a: '一般不先收訂金，網站不提供線上付款，預約由 LINE 專人處理，付款方式與時點於預約確認時講清。可提供收據，開立發票另加稅金，報帳請預約時先告知。' },
 ];
 /** 把 Firestore settings/general 的原始資料整理成首頁內容（缺的欄位用預設） */
+const KEYWORD_SENTENCE='高山接駁、登山接駁、百岳接駁、登山包車、百岳包車、登山口接送與登山接駁車是同一項整車服務；人數不足可登山拼車共乘，整車費用依實際人數分攤。';
 export function resolveHomeContent(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
   const popularTitle = typeof r.popularRoutesTitle === 'string' && r.popularRoutesTitle.trim() ? r.popularRoutesTitle.trim() : '';
+  const blocks=cleanBlocks(r.homeBlocks, popularTitle).map(b=>b.id==='charter'&&b.kind==='text'&&!b.body.includes('登山拼車')?{...b,body:b.body+'\n\n'+KEYWORD_SENTENCE}:b);
   return {
-    blocks: cleanBlocks(r.homeBlocks, popularTitle),
-    faq: (() => { const base = cleanFaq(r.homeFaq, DEFAULT_HOME_FAQ); const have = new Set(base.map((f) => f.q)); return [...base, ...EXTRA_HOME_FAQ.filter((f) => !have.has(f.q))]; })(),
+    blocks,
+    faq: (() => { const base0 = cleanFaq(r.homeFaq, DEFAULT_HOME_FAQ); const base=base0.map((f,i)=>i===0&&!f.a.includes('登山拼車')?{...f,a:f.a+KEYWORD_SENTENCE}:f); const have = new Set(base.map((f) => f.q)); return [...base, ...EXTRA_HOME_FAQ.filter((f) => !have.has(f.q))]; })(),
     permitFaq: cleanFaq(r.permitFaq, DEFAULT_PERMIT_FAQ),
   };
 }

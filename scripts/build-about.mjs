@@ -16,7 +16,7 @@ const LINE = DEFAULT_CONTACT.lineUrl;
 const PHONE = DEFAULT_CONTACT.phone;
 
 const TITLE = '關於亞馬遜高山接駁｜公司登記、乘客傷害責任險與服務規則';
-const DESC = `${BRAND}由${COMPANY.legalName}（統編 ${COMPANY.taxId}）營運，福斯九人座租賃小客車，依法投保強制險並加保國泰產險乘客傷害責任險（每一個人 600 萬元），駕駛具 10 年以上山區經驗。`;
+const DESC = `${BRAND}由${COMPANY.legalName}（統編 ${COMPANY.taxId}）營運，福斯九人座租賃小客車，依法投保強制險並加保國泰產險乘客傷害責任險（每一個人 600 萬元），駕駛具 10 年以上山區經驗。登山接駁費用可先試算。`;
 
 const EXTRA_CSS = `table{width:100%;border-collapse:collapse;margin:12px 0}
 th,td{text-align:left;padding:10px 12px;border:1px solid #065f46;vertical-align:top}

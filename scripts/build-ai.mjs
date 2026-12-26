@@ -21,7 +21,7 @@ const org = {
 fs.mkdirSync(path.join(PUB, 'ai'), { recursive: true });
 fs.writeFileSync(path.join(PUB, 'ai', 'summary.json'), JSON.stringify({
   ...org,
-  description: '全台灣百岳與高山步道登山口包車接送。合法租賃營業車、職業駕照司機，依法投保強制險並加保國泰產險乘客傷害責任險（每一個人 600 萬元）。領隊整合天候與林道判讀，時間由路線、起登與下山時間反推。',
+  description: '高山接駁、登山接駁、百岳接駁、登山包車、百岳包車、登山口接送、登山接駁車與登山拼車共乘，全台灣百岳與高山步道登山口包車接送。合法租賃營業車、職業駕照司機，依法投保強制險並加保國泰產險乘客傷害責任險（每一個人 600 萬元）。領隊整合天候與林道判讀，時間由路線、起登與下山時間反推。',
   serviceArea: ['台北','新北','桃園','新竹','台中','彰化','嘉義','台南','高雄','宜蘭'],
   booking: { channel: 'LINE', url: 'https://lin.ee/TJJLV36', onlinePayment: false, deposit: '一般不先收訂金' },
   pages: urls.map((u) => u.url),
